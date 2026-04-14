@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposta Técnica | Patrimar Engenharia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-badge">Proposta Técnica</div>
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">PATRIMAR Engenharia</p>
+          <h1>Site de Integração de Qualidade para todas as obras em andamento</h1>
+          <p class="hero-text">
+            Plataforma digital unificada para treinamento de integração, orientações operacionais,
+            acompanhamento por obra e quiz de qualidade com registro de conclusão.
+          </p>
+
+          <div class="hero-meta">
+            <div class="meta-card">
+              <span class="meta-label">Referência visual</span>
+              <strong>Modelo atual da proposta</strong>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Período</span>
+              <strong>Abril 2026</strong>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Objetivo</span>
+              <strong>Padronização + escala</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <h2>Resumo executivo</h2>
+          <ul>
+            <li>Uma galeria central reunindo todas as obras.</li>
+            <li>9 páginas internas por obra com navegação lateral.</li>
+            <li>Treinamento, segurança, qualidade, progresso e finalização.</li>
+            <li>Quiz interativo com feedback e certificado digital.</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="section">
+        <div class="section-header">
+          <span class="section-tag">1</span>
+          <div>
+            <h2>Visão Geral do Projeto</h2>
+            <p>
+              Desenvolver um site de Integração de Qualidade unificado para a Patrimar,
+              com estrutura replicável para todas as obras em andamento. Cada obra terá seu
+              próprio ambiente com conteúdo completo, acessado por uma galeria central com cards clicáveis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <span class="section-tag">2</span>
+          <div>
+            <h2>Estrutura do Site</h2>
+            <p>
+              A plataforma será organizada para facilitar o acesso por equipe, obra e etapa de integração.
+              A navegação deve ser clara, rápida e adaptada para desktop e celular.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards two-col">
+          <article class="card feature">
+            <h3>Tela inicial</h3>
+            <p>Galeria com foto, nome, localização e status de cada empreendimento.</p>
+          </article>
+
+          <article class="card feature">
+            <h3>Páginas internas por obra</h3>
+            <p>Navegação lateral fixa com 9 seções estratégicas para orientar o colaborador.</p>
+          </article>
+        </div>
+
+        <div class="topic-grid">
+          <div class="topic-card"><strong>01.</strong><span>Página Inicial</span></div>
+          <div class="topic-card"><strong>02.</strong><span>Objetivo da Obra</span></div>
+          <div class="topic-card"><strong>03.</strong><span>Segurança na Obra</span></div>
+          <div class="topic-card"><strong>04.</strong><span>Andamento da Obra</span></div>
+          <div class="topic-card"><strong>05.</strong><span>Qualidade</span></div>
+          <div class="topic-card"><strong>06.</strong><span>Procedimentos (PES)</span></div>
+          <div class="topic-card"><strong>07.</strong><span>Meio Ambiente</span></div>
+          <div class="topic-card"><strong>08.</strong><span>Quiz de Qualidade</span></div>
+          <div class="topic-card"><strong>09.</strong><span>Finalização</span></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <span class="section-tag">3</span>
+          <div>
+            <h2>Direção visual e experiência</h2>
+            <p>
+              A proposta visual foi reorganizada para transmitir mais solidez, clareza e valor percebido,
+              com menos aparência de documento simples e mais cara de apresentação comercial.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards three-col">
+          <article class="card">
+            <h3>Identidade profissional</h3>
+            <p>Tipografia maior, espaçamento melhor distribuído, blocos bem definidos e leitura mais confortável.</p>
+          </article>
+          <article class="card">
+            <h3>Componentes visuais</h3>
+            <p>Cards informativos, alertas visuais, barras de progresso, galeria de imagens e áreas de destaque.</p>
+          </article>
+          <article class="card">
+            <h3>Responsividade</h3>
+            <p>Layout pensado para desktop, tablet e celular, favorecendo uso em campo e no escritório.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <span class="section-tag">4</span>
+          <div>
+            <h2>Tecnologias previstas</h2>
+            <p>
+              A base técnica permite escalar o projeto, atualizar conteúdos com agilidade e manter uma boa
+              experiência de navegação.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards two-col">
+          <article class="card">
+            <h3>Frontend</h3>
+            <ul class="clean-list">
+              <li>React + TypeScript + Tailwind CSS</li>
+              <li>Rotas dinâmicas por obra</li>
+              <li>Animações suaves para transições</li>
+              <li>PWA <em>(funciona como app no navegador e pode ter acesso mais rápido em campo)</em></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Backend</h3>
+            <ul class="clean-list">
+              <li>Banco de dados para obras, páginas e quizzes</li>
+              <li>Controle de acesso por colaborador e obra</li>
+              <li>Armazenamento de fotos e documentos</li>
+              <li>Painel administrativo para gestão de conteúdo</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <span class="section-tag">5</span>
+          <div>
+            <h2>Cronograma de desenvolvimento</h2>
+            <p>Planejamento em etapas para acelerar a entrega sem comprometer a estrutura do projeto.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-week">Semanas 1 e 2</span>
+            <p>Estrutura base, galeria de obras, sistema visual, menu lateral e navegação.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Semanas 2 e 3</span>
+            <p>Construção das 9 páginas internas de cada obra.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Semanas 3 e 4</span>
+            <p>Quiz interativo, painel administrativo, testes finais e publicação.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section investment-section">
+        <div class="section-header">
+          <span class="section-tag">6</span>
+          <div>
+            <h2>Investimento e leitura estratégica dos planos</h2>
+            <p>
+              Abaixo, os planos foram organizados por faixa de viabilidade para facilitar a tomada de decisão.
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card danger">
+            <span class="status">Baixo alcance</span>
+            <h3>Pro 400</h3>
+            <p class="price">$20<span>/mês</span></p>
+            <p class="price-brl">R$ 116/mês</p>
+            <p class="small-note">
+              Indicado apenas para uma versão mais limitada. Não deve comportar todas as entregas previstas.
+            </p>
+          </article>
+
+          <article class="price-card warning">
+            <span class="status">Viável com limites</span>
+            <h3>Pro 800</h3>
+            <p class="price">$50<span>/mês</span></p>
+            <p class="price-brl">R$ 290/mês</p>
+            <p class="small-note">
+              Permite construir grande parte do projeto, mas pode exigir cortes ou priorização de etapas.
+            </p>
+          </article>
+
+          <article class="price-card success featured">
+            <span class="status">Plano recomendado</span>
+            <h3>Pro 1600</h3>
+            <p class="price">$100<span>/mês</span></p>
+            <p class="price-brl">   R$ 580/mês</p>
+            <p class="small-note">
+              Melhor equilíbrio entre capacidade, segurança de execução e margem para desenvolver a proposta completa.
+            </p>
+          </article>
+        </div>
+
+        <div class="comparison-panel">
+          <div class="comparison-copy">
+            <h3>Comparativo de custo</h3>
+            <p>
+              Em comparação com um desenvolvimento tradicional por agência ou freelancer,
+              o uso da plataforma reduz drasticamente o investimento inicial.
+            </p>
+            <div class="legend">
+              <span><i class="dot traditional"></i> Desenvolvimento tradicional</span>
+              <span><i class="dot lovable"></i> Solução com plataforma</span>
+            </div>
+          </div>
+
+          <div class="chart">
+            <div class="chart-row">
+              <div class="chart-label">Agência / freelancer</div>
+              <div class="chart-bar">
+                <span class="bar traditional-bar" style="width: 96%;">R$ 15.000 a R$ 50.000</span>
+              </div>
+            </div>
+            <div class="chart-row">
+              <div class="chart-label">Plano recomendado</div>
+              <div class="chart-bar">
+                <span class="bar lovable-bar" style="width: 18%;">R$ 580 / mês</span>
+              </div>
+            </div>
+            <div class="chart-row">
+              <div class="chart-label">Economia estimada</div>
+              <div class="chart-bar">
+                <span class="bar savings-bar" style="width: 92%;">95% a 99%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <span class="section-tag">7</span>
+          <div>
+            <h2>Entregas finais</h2>
+            <p>
+              As entregas foram reescritas para comunicar melhor valor, resultado e clareza de escopo.
+            </p>
+          </div>
+        </div>
+
+        <div class="deliverables">
+          <div class="deliverable-card">
+            <h3>Plataforma completa</h3>
+            <p>Site de Integração de Qualidade estruturado para múltiplas obras.</p>
+          </div>
+          <div class="deliverable-card">
+            <h3>Galeria central</h3>
+            <p>Painel unificado com acesso rápido a todos os empreendimentos ativos.</p>
+          </div>
+          <div class="deliverable-card">
+            <h3>Ambiente por obra</h3>
+            <p>9 páginas estratégicas por empreendimento, com navegação clara e padronizada.</p>
+          </div>
+          <div class="deliverable-card">
+            <h3>Quiz com validação</h3>
+            <p>Questionário interativo com pontuação, feedback e certificado digital.</p>
+          </div>
+          <div class="deliverable-card">
+            <h3>Painel de gestão</h3>
+            <p>Área administrativa para atualização de conteúdos, imagens e documentos.</p>
+          </div>
+          <div class="deliverable-card">
+            <h3>Código-fonte organizado</h3>
+            <p>Estrutura pronta para manutenção, expansão e versionamento em repositório.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p><strong>PATRIMAR ENGENHARIA</strong></p>
+      <p>Excelência em cada detalhe da sua obra.</p>
+    </footer>
+  </div>
+</body>
+</html>
